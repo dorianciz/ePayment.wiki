@@ -3,7 +3,7 @@
 * Front-end validation
 * Back-end validation
 * Email notifiatons for carriers of insurances
-* Reports as PDF documents
+* Generating reports as PDF documents
 * Instant calculating prices
 * PayPal
 * Changing mathematical function for price through JBoss Drools file 
