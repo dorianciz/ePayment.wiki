@@ -6,3 +6,4 @@
 * Reports as PDF documents
 * Instant calculating prices
 * PayPal
+* Changing mathematical function for price through JBoss Drools file 
