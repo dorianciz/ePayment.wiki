@@ -1,1 +1,1 @@
-MIT
+[MIT](ePayment/LICENSE)
