@@ -1,3 +1,4 @@
+* Buying insurances
 * Localization
 * Front-end validation
 * Back-end validation
